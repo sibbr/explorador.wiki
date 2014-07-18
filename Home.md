@@ -11,8 +11,6 @@ O código deste portal foi baseado no código produzido pela rede [Canadensys](h
 1. [portal-biodiversidade](github.com/sibbr/portal-biodiversidade): Código base do portal, comporta as funcionalidades do explorador geográfico de dados, busca com filtros, download dos dados, etc. Em termos de desenvolvimento, é o back end do portal.
 2. [portal-web-theme](github.com/sibbr/portal-web-theme): Em termos de desenvolvimento, está relacionado à customização do front end do portal, especialmente temas, estilo, liguagem, etc.
 
-Caso você tenha interesse em instanciar o portal para visualizar seus dados, mais informações disponíveis na  [Guia de instalação](https://github.com/sibbr/portal-biodiversidade/wiki/Guia-de-instala%C3%A7%C3%A3o)
-
 ### Documentação técnica
 * [Customizando o portal-biodiversidade](wiki/Customizar) 
 * [Internacionalização (i18n)](wiki/Internationalizar)
@@ -23,3 +21,5 @@ Caso você tenha interesse em instanciar o portal para visualizar seus dados, ma
 * [Filtros](wiki/Guia-do-Usu%C3%A1rio:-Filtros)
 * [Baixar Resultados](wiki/Guia-do-Usu%C3%A1rio:-Baixar-resultados)
 * [Processamento dos Dados](wiki/Guia-do-Usu%C3%A1rio:-Processamento-dos-dados)
+
+## Caso você tenha interesse em instanciar o portal para visualizar seus dados, ou seja um desenvolvedor interessado em contribuir para o desenvolvimento do projeto, mais informações disponíveis na  [Guia de instalação](https://github.com/sibbr/portal-biodiversidade/wiki/Guia-de-instala%C3%A7%C3%A3o)
