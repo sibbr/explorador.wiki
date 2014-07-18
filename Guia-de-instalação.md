@@ -5,6 +5,7 @@ Este guia vai explicar os passos necessários para instalar e configurar o **por
 Antes de instalar o portal-biodiversidade, é necessário instalar e configurar os seguintes softwares:
 
 ## Core system
+* [Java 1.6 (JDK)](https://java.com/download)
 * [Tomcat 8](http://tomcat.apache.org/)
 * [Postgresql 9.2](http://www.postgresql.org/)
 * [Postgis 2.1](http://postgis.net/)
@@ -35,3 +36,7 @@ O **portal-biodiversidade** atualmente trabalha com dados inseridos pela **ferra
 * [tile-server](https://github.com/sibbr/tile-server)
 
 Para ter o suporte da ferramenta de visualização dos registros de ocorrência em um mapa, é necessário instanciar um tile-server do Windshaft. Para aprender como instalar, configurar e iniciar esta aplicação, [clique aqui](https://github.com/sibbr/tile-server/wiki). Quando concluir esta etapa, siga para o próximo passo. **Caso você já tenha um tile-server pronto e conectado à base de dados povoada com registros, pule este passo.**
+
+# Construindo a aplicação
+
+Após concluir com sucesso todos os passos anteriors, siga os passos para construir a aplicação [clicando aqui](aplicação). 
