@@ -7,8 +7,6 @@ Antes de instalar o portal-biodiversidade, é necessário instalar e configurar 
 ## Core system
 * [Java 1.6 (JDK)](https://java.com/download)
 * [Tomcat 8](http://tomcat.apache.org/)
-* [Postgresql 9.2](http://www.postgresql.org/)
-* [Postgis 2.1](http://postgis.net/)
 
 ## Bibliotecas locais
 * [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access)
