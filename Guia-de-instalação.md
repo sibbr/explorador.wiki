@@ -37,4 +37,4 @@ Para ter o suporte da ferramenta de visualização dos registros de ocorrência 
 
 # Construindo a aplicação
 
-Após concluir com sucesso todos os passos anteriors, siga os passos para construir a aplicação [clicando aqui](aplicação). 
+Após concluir com sucesso todos os passos anteriors, siga os passos para construir a aplicação [clicando aqui](https://github.com/sibbr/portal-biodiversidade/wiki/Construindo-a-aplica%C3%A7%C3%A3o). 
