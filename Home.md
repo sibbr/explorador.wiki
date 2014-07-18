@@ -1,6 +1,6 @@
 ### Sejam bem vind@s à Wiki do portal-biodiversidade!
 
-Esta Wiki descreve a estrutura geral do Portal de Dados de Biodiversidade do Sistema de Informação sobre a Biodiversidade Brasileira, o SiBBr. O portal é um esforço da equipe de desenvolvimento, alocada no Laboratório Nacional de Computação Científica, o LNCC, em Petrópolis-RJ. A equipe encontra-se sob a gestão do Ministério da Ciência, Tecnologia e Inovação, o MCTI, em parceria com o Programa das Nações Unidas para o Meio Ambiente, o PNUMA.
+Esta Wiki descreve a estrutura geral do Portal de Dados de Biodiversidade do Sistema de Informação sobre a Biodiversidade Brasileira, o SiBBr. O portal é um esforço da equipe de desenvolvimento, alocada no Laboratório Nacional de Computação Científica, o LNCC, em Petrópolis-RJ. A equipe se encontra sob a gestão do Ministério da Ciência, Tecnologia e Inovação, o MCTI, em parceria com o Programa das Nações Unidas para o Meio Ambiente, o PNUMA.
 
 Este portal tem como objetivo exibir todos os conjuntos de dados dos publicadores que participam da rede SiBBr, através da busca de seus dados nas instâncias da ferramenta Integrated Publishing Toolkit, o IPT, do Global Biodiversity Information Facility, o GBIF.
 
