@@ -12,10 +12,11 @@ O código deste portal foi baseado no código produzido pela rede [Canadensys](h
 2. [portal-web-theme](github.com/sibbr/portal-web-theme): Em termos de desenvolvimento, está relacionado à customização do front end do portal, especialmente temas, estilo, liguagem, etc.
 
 ### Documentação técnica
-* [Customizando o portal-biodiversidade](wiki/Customizar) 
-* [Internacionalização (i18n)](wiki/Internationalizar)
 * [Arquitetura](wiki/Arquitetura)
 * [Guia de instalação](wiki/Guia-de-instala%C3%A7%C3%A3o)
+* [Customizando o portal-biodiversidade](wiki/Customizar) 
+* [Internacionalização](wiki/Internationalizar)
+
 
 ### Documentação de usuário
 * [Filtros](wiki/Guia-do-Usu%C3%A1rio:-Filtros)
