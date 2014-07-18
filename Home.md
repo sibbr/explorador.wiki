@@ -20,6 +20,6 @@ Caso você tenha interesse em instanciar o portal para visualizar seus dados, ma
 * [Guia de instalação](wiki/Guia-de-instala%C3%A7%C3%A3o)
 
 ### Documentação de usuário
-* [Filtros](wiki/filtros)
-* [Baixar Resultados](wiki/baixar)
-* [Processamento dos Dados](wiki/data-processing)
+* [Filtros](wiki/Guia-do-Usu%C3%A1rio:-Filtros)
+* [Baixar Resultados](wiki/Guia-do-Usu%C3%A1rio:-Baixar-resultados)
+* [Processamento dos Dados](wiki/Guia-do-Usu%C3%A1rio:-Processamento-dos-dados)
