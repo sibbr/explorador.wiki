@@ -11,7 +11,7 @@ Antes de instalar o portal-biodiversidade, é necessário instalar e configurar 
 * [Windshaft](https://github.com/Vizzuality/Windshaft)
 * [tile-server](https://github.com/Canadensys/tile-server)
 
-Para um guia de instalação do Windshaft, acesse [Configurando o Windshaft](https://github.com/Canadensys/canadensys-explorer/wiki/Windshaft-Setup)
+Para um guia de instalação do Windshaft, acesse [Configurando o Windshaft](https://github.com/sibbr/portal-biodiversidade/wiki/Configurando-o-Windshaft)
 
 # Configurar o portal-biodiversidade
 ## Fonte
