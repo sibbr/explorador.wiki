@@ -17,26 +17,6 @@ sudo apt-get install libmapnik-dev
 3. Execute ./configure e verifique o cumprimento de todas as dependências
 4. Execute o make && make install como super-usuário.
 
-## Node.js
-
-Testado com node.js version 0.10.21, 0.10.25, 0.10.28.
-
-## Node Package Manager
-
-O NPM é utilizado para baixar e instalar as aplicações e dependências do tiponode.js.
-
-```bash
-sudo apt-get install npm
-```
-
-## Redis
-
-O Windshaft usa o Redis para manter o tiles estilizando
-
-```bash
-sudo apt-get install redis-server
-```
-
 ## Windshaft
 
 Do diretório em que você desejar instalar as aplicações node.js, execute:
