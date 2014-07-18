@@ -8,7 +8,6 @@ Antes de instalar o portal-biodiversidade, é necessário instalar e configurar 
 * [Postgis 2.1](http://postgis.net/)
 
 ## Map support
-* [Windshaft](https://github.com/Vizzuality/Windshaft)
 * [tile-server](https://github.com/sibbr/tile-server)
 
 # Configurar o portal-biodiversidade
