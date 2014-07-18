@@ -1,4 +1,4 @@
-Para ter uma customização deste software, basta realizar os seguintes passos.
+Para realizar uma customização deste software , aplicando seu estilo e marcas à aplicação para uso próprio, basta realizar os seguintes passos.
 
 ## Antes de começar, é necessário:
 
