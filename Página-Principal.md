@@ -12,3 +12,17 @@ O código deste portal foi baseado no código produzido pela rede [Canadensys](h
 2. [portal-web-theme](github.com/sibbr/portal-web-theme): Em termos de desenvolvimento, está relacionado à customização do front end do portal, especialmente temas, estilo, liguagem, etc.
 
 É possível instanciar o portal para visualizar os seus dados. Caso seja este o seu interesse, mais informações disponíveis na página [Preparando o ambiente de desenvolvimento](https://github.com/sibbr/portal-biodiversidade/wiki/ambiente)
+
+The Canadensys Explorer allows you to explore, filter, visualize and download all the specimen records published through the Canadensys network. All individual datasets are available on the Canadensys repository and via the Global Biodiversity Information Facility (GBIF) as well.
+
+## Table of contents
+### User documentation
+* [Filters](wiki/Filters)
+* [Download result](wiki/download-result)
+* [Data processing](wiki/data-processing)
+
+### Technical documentation
+* [Customization](wiki/Customization) 
+* [Internationalization (i18n)](wiki/Internationalization)
+* [Architecture](wiki/Architecture)
+* [Installation Guide](wiki/Guia-de-instala%C3%A7%C3%A3o)
