@@ -10,4 +10,4 @@ The Canadensys Explorer allows you to explore, filter, visualize and download al
 * [Customization](wiki/Customization) 
 * [Internationalization (i18n)](wiki/Internationalization)
 * [Architecture](wiki/Architecture)
-* [Installation Guide](wiki/Installation-Guide)
+* [Installation Guide](wiki/Guia-de-instala%C3%A7%C3%A3o)
