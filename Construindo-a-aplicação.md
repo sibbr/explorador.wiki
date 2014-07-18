@@ -1,4 +1,3 @@
-
 # Construindo a aplicação
 
 ### Baixando o código fonte
@@ -68,5 +67,11 @@ Uma alternativa prática para o ambiente de desenvolvimento é a utilização do
 4. Move o .war compilado do diretório target/ para o diretório webapps/ do servidor tomcat
 5. Reinicia o servidor tomcat
 6. Limpa o cache do servidor redis local
+
+Para executar o script deploy, no terminal:
+
+```bash
+sh deploy
+```
 
 '**Observação:** Durante a compilação(2), o processo pede uma confirmação no console sobre a versão do projeto, que o usuário deve responder usando o teclado, com "y" para prosseguir, ou "n" para cancelar.'
