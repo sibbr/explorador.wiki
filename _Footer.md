@@ -1,1 +1,1 @@
-Feedback, ideas and comments are always welcome.
+Sugestões, ideas e comentários são bem vindos.
