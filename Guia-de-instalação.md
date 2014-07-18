@@ -4,7 +4,7 @@ Este guia vai explicar os passos necessários para instalar e configurar o **por
 
 Antes de instalar o portal-biodiversidade, é necessário instalar e configurar os seguintes softwares:
 
-## Core system
+## Ferramentas de sistema
 * [Java 1.6 (JDK)](https://java.com/download)
 * [Tomcat 8](http://tomcat.apache.org/)
 
@@ -29,7 +29,7 @@ O **portal-biodiversidade** exibe dados e consultas trazidas de uma base Postgre
 
 O **portal-biodiversidade** atualmente trabalha com dados inseridos pela **ferramenta de colheita e indexação do Canadensys**, o [canadensys-harvester](https://github.com/Canadensys/canadensys-harvester). Entretanto, o portal-biodiversidade não depende da ferramenta de colheita em si, desde que os esquemas e regras da base de dados sejam respeitados. **Caso você já tenha uma base de dados pronta e povoada com registros, pule este passo.**
 
-## Map support
+## Suporte a mapas
 
 * [tile-server](https://github.com/sibbr/tile-server)
 
