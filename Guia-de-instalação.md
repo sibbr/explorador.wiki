@@ -9,8 +9,14 @@ Antes de instalar o portal-biodiversidade, é necessário instalar e configurar 
 * [Tomcat 8](http://tomcat.apache.org/)
 
 ## Bibliotecas locais
+* [portal-web-theme](https://github.com/sibbr/portal-web-theme)
 * [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access)
 
+### portal-web-theme
+
+Esta biblioteca é responsável pelos componentes de front-end do portal-biodiversidade, como internacionalização, estilos, etc. Para instalar esta biblioteca localmente, acesse a [wiki de instalação do portal-web-theme](https://github.com/sibbr/portal-web-theme/wiki)
+
+### Canadensys-data-access
 Esta biblioteca é análoga à camada de conexão ao banco de dados. Para instalar esta biblioteca localmente com o maven, faça um clone do código fonte. No terminal:
 
 ```bash
