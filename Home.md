@@ -1,4 +1,4 @@
-## Sejam bem vind@s à Wiki do portal-biodiversidade!
+### Sejam bem vind@s à Wiki do portal-biodiversidade!
 
 Esta Wiki descreve a estrutura geral do Portal de Dados de Biodiversidade do Sistema de Informação sobre a Biodiversidade Brasileira, o SiBBr. O portal é um esforço da equipe de desenvolvimento, alocada no Laboratório Nacional de Computação Científica, o LNCC, em Petrópolis-RJ.
 
@@ -13,16 +13,13 @@ O código deste portal foi baseado no código produzido pela rede [Canadensys](h
 
 É possível instanciar o portal para visualizar os seus dados. Caso seja este o seu interesse, mais informações disponíveis na página [Preparando o ambiente de desenvolvimento](https://github.com/sibbr/portal-biodiversidade/wiki/ambiente)
 
-The Canadensys Explorer allows you to explore, filter, visualize and download all the specimen records published through the Canadensys network. All individual datasets are available on the Canadensys repository and via the Global Biodiversity Information Facility (GBIF) as well.
-
-## Table of contents
-### User documentation
+### Documentação de usuário
 * [Filters](wiki/Filters)
 * [Download result](wiki/download-result)
 * [Data processing](wiki/data-processing)
 
-### Technical documentation
-* [Customization](wiki/Customization) 
-* [Internationalization (i18n)](wiki/Internationalization)
-* [Architecture](wiki/Architecture)
-* [Installation Guide](wiki/Guia-de-instala%C3%A7%C3%A3o)
+### Documentação técnica
+* [Customizando o portal-biodiversidade](wiki/Customizar) 
+* [Internacionalização (i18n)](wiki/Internationalizar)
+* [Arquitetura](wiki/Arquitetura)
+* [Guia de instalação](wiki/Guia-de-instala%C3%A7%C3%A3o)
