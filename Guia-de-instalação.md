@@ -9,18 +9,19 @@ Antes de instalar o portal-biodiversidade, é necessário instalar e configurar 
 
 ## Map support
 * [Windshaft](https://github.com/Vizzuality/Windshaft)
-* [tile-server](https://github.com/Canadensys/tile-server)
+* [tile-server](https://github.com/sibbr/tile-server)
 
 Para um guia de instalação do Windshaft, acesse [Configurando o Windshaft](https://github.com/sibbr/portal-biodiversidade/wiki/Configurando-o-Windshaft)
 
 # Configurar o portal-biodiversidade
+
 ## Fonte
 Saiba como configurar o código fonte na sessão [Configurando o código fonte](https://github.com/Canadensys/canadensys-explorer/wiki/SourceSetup)
 
 ## Configurar a base de dados
-Saiba como configurar a base de dados utilizada pelo portal na sessão [Configurando o banco de dados](https://github.com/Canadensys/canadensys-explorer/wiki/PostgreSQL-Setup)
+Para configurar a base de dados utilizada pelo portal, acesse a [Wiki do projeto portal-database](https://github.com/sibbr/portal-database/wiki)
 
-## Configurações
+## Configurações do portal
 
 1. Crie o arquivo 'config/production/portal-config.properties' baseado no arquivo de exemplo 'portal-config.properties.example' utilizando os seus parâmetros.
 2. O arquivo 'config/production/version.properties' é utilizado para armazenar a versão da aplicação. Este arquivo será automaticamente produzido pelo script Gradle quando a opção 'buildProduction' for utilizada. A versão da aplicação será utilizada para acessar recursos como arquivos JavaScript e CSS. Isto irá obrigar os navegadores a pegar a versão mais atual dos arquivos sempre que uma nova versão da aplicação for compilada.
