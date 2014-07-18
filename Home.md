@@ -13,13 +13,13 @@ O código deste portal foi baseado no código produzido pela rede [Canadensys](h
 
 Caso você tenha interesse em instanciar o portal para visualizar seus dados, mais informações disponíveis na  [Guia de instalação](https://github.com/sibbr/portal-biodiversidade/wiki/Guia-de-instala%C3%A7%C3%A3o)
 
-### Documentação de usuário
-* [Filters](wiki/Filters)
-* [Download result](wiki/download-result)
-* [Data processing](wiki/data-processing)
-
 ### Documentação técnica
 * [Customizando o portal-biodiversidade](wiki/Customizar) 
 * [Internacionalização (i18n)](wiki/Internationalizar)
 * [Arquitetura](wiki/Arquitetura)
 * [Guia de instalação](wiki/Guia-de-instala%C3%A7%C3%A3o)
+
+### Documentação de usuário
+* [Filtros](wiki/filtros)
+* [Baixar Resultados](wiki/baixar)
+* [Processamento dos Dados](wiki/data-processing)
