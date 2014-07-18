@@ -1,4 +1,4 @@
-Este guia vai explicar os passos necessários para instalar o portal-biodiversidadeno seu servidor.
+Este guia vai explicar os passos necessários para instalar o portal-biodiversidade no seu servidor.
 
 # Dependências
 Antes de instalar o portal-biodiversidade, é necessário instalar e configurar os seguintes softwares:
