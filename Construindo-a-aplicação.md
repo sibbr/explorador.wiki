@@ -8,13 +8,23 @@ git clone git@github.com:sibbr/portal-biodiversidade.git
 
 # Configurar o portal-biodiversidade
 
+-    **Dependências**
+
+É importante lembrar que o explorador depende de um projeto responsável pela customização básica: cabeçalho, rodapé e todo o estilo (styling) da aplicação.
+
+Para tal, clone o repositório [web-theme](https://github.com/sibbr/web-theme):
+
+```bash
+git clone git@github.com:sibbr/web-theme.git
+```
+
 ## Propriedades
 
 1. Crie o arquivo 'config/production/portal-config.properties' baseado no arquivo de exemplo 'portal-config.properties.example' utilizando os seus parâmetros.
 
 Aqui, as configurações **mais importantes** a se observar e adaptar para uma customização são:
 
-* Língua - línguas suportadas
+* Idioma - idiomas suportados
 * Conexão ao banco de dados - parâmetros de conexão à base de dados
 * Servidor de e-mail - parâmetros de conexão ao servidor de e-mail para envio de mensagens aos usuários
 * Tile-server - parâmetros de conexão ao tile-server para projeção dos pontos no mapa
