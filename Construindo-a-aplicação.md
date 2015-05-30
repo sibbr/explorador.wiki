@@ -3,10 +3,10 @@
 ### Baixando o código fonte
 
 ```bash
-git clone git@github.com:sibbr/portal-biodiversidade.git
+git clone git@github.com:sibbr/explorador.git
 ```
 
-# Configurar o portal-biodiversidade
+# Configurar o explorador
 
 -    **Dependências**
 
