@@ -1,4 +1,4 @@
-O portal-biodiversidade pode ser traduzido em diferentes línguas. Para fazer isso, no caso de uma customização do portal, para adicionar uma nova linguagem, é necessário aplicar alterações no [portal-web-theme](https://github.com/sibbr/portal-web-theme) e também as seguintes alterações no **portal-biodiversidade**:
+O **explorador** pode ser traduzido em diferentes línguas. Para fazer isso, no caso de uma customização do portal, para adicionar uma nova linguagem, é necessário aplicar alterações no [web-theme](https://github.com/sibbr/web-theme) e também as seguintes alterações no **explorador**:
 
 # Adicionando uma nova língua
 
@@ -28,10 +28,10 @@ ocorrencias=occurrences
 
 ## web-theme
 
-Para conlcuir a customização da língua, no projeto [portal-web-theme](https://github.com/sibbr/portal-web-theme), você também deve fornecer os [recursos](https://github.com/sibbr/portal-web-theme/tree/master/src/main/resources) para o seu tema.
+Para conlcuir a customização da língua, no projeto [web-theme](https://github.com/sibbr/web-theme), você também deve fornecer os [recursos](https://github.com/sibbr/web-theme/tree/master/src/main/resources) para o seu tema.
 
 # URLs internacionalizadas
-O **portal-biodiversidade** está utilizando de URLs i18n, o que significa, por exemplo, que a URL da página de busca  é `/en/search` para o inglês e `/pt/busca` para o português.
+O **explorador** está utilizando de URLs i18n, o que significa, por exemplo, que a URL da página de busca  é `/en/search` para o inglês e `/pt/busca` para o português.
 
 ## Detalhes
 Internamente, todos os pedidos são convertidos para `/search?lang=pt` ou `/search?lang=en`. 
