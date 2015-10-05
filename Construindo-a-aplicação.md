@@ -39,7 +39,7 @@ Aqui, as configurações **mais importantes** a se observar e adaptar para uma c
 
 ### Gradle
 
-O portal-biodiversidade utiliza o [Gradle](http://www.gradle.org/) como ferramenta de gestçai de construção.
+O explorador utiliza o [Gradle](http://www.gradle.org/) como ferramenta de gestçai de construção.
 A versão sugerida é a 1.10+. Para instalar o gradle em distribuições GNU/Linux baseadas em Ubuntu:
 
 ```bash
@@ -48,7 +48,7 @@ sudo aptitude install gradle
 
 ### Testes
 
-Para realizar os testes unitários, basta executar no terminal o seguinte comando, no diretório raiz do projeto portal-biodiversidade:
+Para realizar os testes unitários, basta executar no terminal o seguinte comando, no diretório raiz do projeto explorador:
 
 ```
 gradle clean test
@@ -62,14 +62,16 @@ gradle clean --daemon runIntegrationTest
 
 ### Construção (build)
 
-Para construir a aplicação, basta executar no terminal o seguinte comando, no diretório raiz do projeto portal-biodiversidade:
+Para construir a aplicação, basta executar no terminal o seguinte comando, no diretório raiz do projeto explorador:
 
 ```bash
 gradle clean buildProduction
 ```
-O código compilado estará comprimido no arquivo `build/portal-biodiversidade.war`. Mova este arquivo para o diretório webapps do servidor tomcat e a aplicação subirá no endereço `http://localhost:port/portal-biodiversidade`, de acordo com as configurações do seu Tomcat.
+O código compilado estará comprimido no arquivo `build/explorador.war`. Mova este arquivo para o diretório webapps do servidor tomcat e a aplicação subirá no endereço `http://localhost:port/explorador`, de acordo com as configurações do seu Tomcat.
 
-Uma alternativa prática para o ambiente de desenvolvimento é a utilização do script [deploy](https://github.com/sibbr/portal-biodiversidade/blob/master/deploy). Abra o arquivo, edite de acordo com as suas configurações de ambiente. O script conta com um **--help** que descreve a sua utilização. Este script realiza as seguintes funções:
+Uma alternativa prática para o ambiente de desenvolvimento é a utilização do script [deploy](https://github.com/sibbr/explorador/blob/master/deploy). Abra o arquivo, e **edite de acordo com as suas configurações de ambiente**.
+
+O script conta com um **--help** que descreve a sua utilização. Este script realiza as seguintes funções:
 
 1. Derruba o servidor tomcat da aplicação, caso esteja ligado
 2. Compila o código
