@@ -10,22 +10,10 @@ Antes de instalar o explorador, é necessário instalar e configurar os seguinte
 
 ## Bibliotecas locais
 * [web-theme](https://github.com/sibbr/web-theme)
-* [liger-data-access](https://github.com/WingLongitude/liger-data-access)
 
 ### web-theme
 
 Esta biblioteca é responsável pelos componentes de front-end do portal-biodiversidade, como internacionalização, estilos, etc. Para instalar esta biblioteca localmente, acesse a [wiki de instalação do web-theme](https://github.com/sibbr/web-theme/wiki)
-
-### Liger-data-access
-Esta biblioteca é análoga à camada de conexão ao banco de dados. Para instalar esta biblioteca localmente com o maven, faça um clone do código fonte. No terminal:
-
-```bash
-git clone git@github.com:WingLongitude/liger-data-access.git
-cd liger-data-access
-mvn clean install
-```
-
-Pronto! Com isso, esta biblioteca estará instalada com sucesso e pronta para ser utilizada pelo portal-biodiversidade no momento da compilação. Observe a compatibilidade entre a biblioteca liger e a versão suportada pelo explorador. Siga para o próximo passo!
 
 ## Configurar a base de dados
 
