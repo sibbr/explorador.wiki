@@ -8,8 +8,14 @@ Portanto, o explorador é um repositório de dados de biodiversidade, focado em 
 
 O código deste portal foi baseado no código produzido pela rede [Canadensys](http://www.canadensys.net), e está organizado da seguinte forma:
 
-1. [explorador](github.com/sibbr/explorador): Código base do portal, comporta as funcionalidades do explorador geográfico de dados, busca com filtros, download dos dados, etc.
-2. [web-theme](github.com/sibbr/web-theme): Em termos de desenvolvimento, está relacionado à customização do front end do portal, especialmente temas, estilo, liguagem, etc.
+![Arquitetura SiBBr](https://raw.githubusercontent.com/sibbr/explorador/master/doc/software-design/explorador.png)
+
+1. [explorador](https://github.com/sibbr/explorador): Código base do portal, comporta as funcionalidades do explorador geográfico de dados, busca com filtros, download dos dados, etc.
+2. [web-theme](https://github.com/sibbr/web-theme): Em termos de desenvolvimento, está relacionado à customização do front end do portal, especialmente temas, estilo, liguagem, etc.
+3. [lontra-harvester](https://github.com/winglongitude/lontra-harvester): Projeto comunitário. Ferramenta de colheita e indexação que permite a criação e preenchimento das tabelas de banco de dados que armazenam as informações exibidas no portal. 
+4. [liger-data-acess](https://github.com/winglongitude/lontra-harvester): Projeto comunitário. Biblioteca Java que utiliza tecnologias Hibernate/JDBC para realizar a interface de comunicação entre aplicação e a base de dados PostgreSQL.
+5. [api](https://github.com/sibbr/api): Aplicação web responsável por fornecer um serviço de consulta aos dados do portal de maneira automatizada através de uma API;
+6. [tile-server](https://github.com/sibbr/tile-server): Aplicação responsável por fornecer um serviço para projetar na tela os pontos relativos aos registros de ocorrência que possuem coordenadas. Este serviço é consumido pelo explorador.
 
 ### Documentação técnica
 * [Arquitetura](wiki/Arquitetura)
